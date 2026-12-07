@@ -36,6 +36,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="1084" height="762" alt="AdobeExpressPhotos_4a4606e24b6e4b959dc1733db50acb5d_CopyEdited" src="https://github.com/user-attachments/assets/6d6253fb-a570-4b71-a246-1c9890184ce8" />
 
 
 ## RESULT:
